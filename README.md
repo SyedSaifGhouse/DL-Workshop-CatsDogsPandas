@@ -83,6 +83,3 @@ print(device)
 ### Confusion Matrix:
 <img width="923" height="713" alt="image" src="https://github.com/user-attachments/assets/895ddc33-4a8d-4dbb-b34b-5db8178b8084" />
 
-image
-Confusion Matrix:
-image
